@@ -1,0 +1,158 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+}
+
+body > #root > div {
+  min-height: 100vh;
+}
+
+#root h1 {
+  color: #1e293b;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+#root > div {
+  padding: 35px 45px;
+}
+
+/* Back to Dashboard button */
+#root button {
+  cursor: pointer;
+  border: none;
+  border-radius: 7px;
+  transition: 0.3s;
+}
+
+#root > div > button {
+  background: #1e293b;
+  color: white;
+  padding: 12px 20px;
+  margin: 15px 0 30px;
+}
+
+/* Section headings */
+#root h2 {
+  color: #1e293b;
+  font-size: 21px;
+  margin-bottom: 20px;
+}
+
+/* Add member form */
+#root form {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  gap: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+#root input,
+#root select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 14px;
+  outline: none;
+}
+
+#root input:focus,
+#root select:focus {
+  border-color: #2563eb;
+}
+
+/* Add button */
+#root form button {
+  background: #2563eb;
+  color: white;
+  padding: 14px 22px;
+  font-weight: bold;
+}
+
+#root form button:hover {
+  background: #1d4ed8;
+}
+
+/* Members table */
+#root table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+#root th {
+  background: #eff6ff;
+  color: #1e293b;
+  padding: 17px;
+  text-align: left;
+  border: none;
+}
+
+#root td {
+  padding: 17px;
+  color: #475569;
+  border-bottom: 1px solid #e2e8f0;
+  border-left: none;
+  border-right: none;
+}
+
+#root tr:hover {
+  background: #f8fafc;
+}
+
+/* Remove button */
+#root td button {
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 9px 16px;
+  font-weight: bold;
+}
+
+#root td button:hover {
+  background: #fecaca;
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+  #root form {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  #root > div {
+    padding: 20px 15px;
+  }
+
+  #root form {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  #root table {
+    font-size: 12px;
+  }
+
+  #root th,
+  #root td {
+    padding: 10px;
+  }
+}
+
